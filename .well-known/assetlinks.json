@@ -1,0 +1,9 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.upgradediri.app",
+        "sha256_cert_fingerprints": ["46:F4:3D:D2:12:C1:34:52:E7:F4:5B:1C:51:1B:2F:17:A7:71:8D:D5:44:5D:FD:FD:F3:58:48:24:44:A2:2E:89"]
+      }
+    }]
+    
